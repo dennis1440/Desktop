@@ -1,0 +1,18 @@
+const HEADING_TEXT = document.querySelector("#heading_text");
+const ABOUT_ME_SECTION = document.querySelector("#about_me");
+//changing the text content of an elements
+HEADING_TEXT.innerText = "Timothy Sakoma";
+
+// using javascript to insert multiple html elements
+ABOUT_ME_SECTION.innerHTML = `
+<h2>About Me<h2/>
+<p>My Name is Timothy<p/>
+<p>I am from Niger state<p/>
+<p>I Love Traveling<p/>
+<img src="https://th.bing.com/th/id/OIP.PlSOPf0P4bjWd-LTLwofHgHaHa?rs=1&pid=ImgDetMain">
+
+ABOUT_ME_SECTION.style.backgroundColor = "red";
+ABOUT_ME_SECTION.style.color = "white";
+ABOUT_ME_SECTION.style.width = "60rem";
+ABOUT_ME_SECTION.style.padding = "10px";
+ABOUT_ME_SECTION.style.borderRadius = "8px";

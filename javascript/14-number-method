@@ -1,0 +1,17 @@
+let costPerUnit = "200.89";
+let number_of_quatity = 73;
+
+// parseInt(value) convert a string to a number
+// parseFloat(value) convert string value with a decimal point
+
+let totalCost = parseInt(costPerUnit) * number_of_quatity;
+let actualCost = parseFloat(costPerUnit) * number_of_quatity;
+
+console.log(totalCost);
+console.log(actualCost);
+
+// tostring() converts a number data type to a string
+let age = 678;
+
+console.log(age);
+console.log(age.toString() + 10);
